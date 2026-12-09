@@ -451,6 +451,7 @@ footer h2 { color: #fff; }
     <a class="wordmark" href="#top" aria-label="PTCGO Revival, top of page">PTCGO <span>Revival</span></a>
     <nav class="main" aria-label="Page sections">
       <a href="#start">How to join</a>
+      <a href="#signup">Sign up</a>
       <a href="#cards">Cards</a>
       <a href="#sets">Sets</a>
       <a href="#linux">Linux</a>
@@ -513,6 +514,10 @@ footer h2 { color: #fff; }
       <div class="sec-head">
         <h2>Patch notes</h2>
         <p class="sec-note">Newest first.</p>
+      </div>
+      <p class="pn-date">9 December 2026</p>
+      <div class="spec">
+        <div class="item"><div class="tag">Accounts</div><h3>New sign-up page</h3><p>Accounts are now made on the <a href="#signup">sign-up page</a> instead of by logging in with a new name, which let anyone make endless accounts. The page has a short browser check and limits per connection, so sign-ups can stay open.</p><ul class="pn-list"><li>Logging in with a name that has no account no longer creates one</li><li>3 accounts a day and 10 tries an hour per internet connection</li><li>Existing accounts log in as before</li></ul></div>
       </div>
       <p class="pn-date">5 December 2026</p>
       <div class="spec">
@@ -607,8 +612,9 @@ footer h2 { color: #fff; }
         <div class="panel"><div class="inner holo">
           <span class="rar">&#9679;&#9670;&#9733;</span>
           <div class="no">Step 3 / 3</div>
-          <h3>Sign in &amp; play</h3>
-          <p>Start the client and sign in with any username and password. The account is created the first time you log in. Pick a deck and join the versus queue.</p>
+          <h3>Sign up &amp; play</h3>
+          <p>Create your account on the <a href="#signup"><b>Sign up</b></a> page first: logging in with a new name no longer makes one. Then start the client, sign in with that username and password, pick a deck and join the versus queue.</p>
+          <a class="btn primary signup-link" href="#signup">Create an account</a>
         </div></div>
       </div>
       <p class="fine" style="margin-top:22px;max-width:80ch">If Notepad will not let you save, close it, right-click Notepad, choose Run as administrator, and open <code>cake.cfg</code> from there. Keep a copy of the original <code>cake.cfg</code> before you edit it. Changing it back reverts the client to its original settings. Never share your password: staff will never ask for it.</p>
@@ -618,6 +624,38 @@ footer h2 { color: #fff; }
         <tr><th>System</th><td>A Windows computer. The original installer is a Windows .msi file.</td></tr>
         <tr><th>Network</th><td>Internet access. Your network must allow outbound TCP on port 39389 for the game connection and port 80 for downloads, unless the server owner says otherwise.</td></tr>
       </table></div>
+    </div>
+  </section>
+
+  <section id="signup">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Sign up</h2>
+        <p class="sec-note">Accounts are made on the sign-up page, not in the game. Register once, then log in to the client with the same name and password.</p>
+      </div>
+      <div class="three">
+        <div class="panel"><div class="inner holo">
+          <span class="rar">&#9679;</span>
+          <div class="no">Username</div>
+          <h3>Pick a name</h3>
+          <p>3 to 16 letters, digits, <b>.</b> <b>_</b> or <b>-</b>, starting with a letter or digit. It is also your name in the game. Capitals don't matter for logging in: <b>Ash</b> and <b>ash</b> are the same account.</p>
+        </div></div>
+        <div class="panel"><div class="inner holo">
+          <span class="rar">&#9679;&#9670;</span>
+          <div class="no">Register</div>
+          <h3>Create your account</h3>
+          <p>Choose a password of 8 to 64 characters you don't use anywhere else. A short browser check runs on its own, then press <b>Create account</b>.</p>
+          <a class="btn primary signup-link" id="signup-btn" href="#">Open the sign-up page</a>
+          <p class="fine" id="signup-closed-note" style="display:none">Sign-up link coming soon.</p>
+        </div></div>
+        <div class="panel"><div class="inner holo">
+          <span class="rar">&#9679;&#9670;&#9733;</span>
+          <div class="no">Play</div>
+          <h3>Log in</h3>
+          <p>Start the client and sign in with exactly that username and password. Your starter decks are waiting. No client yet? Follow <a href="#start"><b>How to join</b></a>.</p>
+        </div></div>
+      </div>
+      <p class="fine" style="margin-top:22px;max-width:80ch">To keep bots out, each internet connection can make 3 accounts a day and try 10 times an hour. Sign-ups are sometimes closed for maintenance; the page says so, and existing accounts can always log in. One account per player, please.</p>
     </div>
   </section>
 
@@ -692,6 +730,8 @@ footer h2 { color: #fff; }
     <div class="wrap">
       <div class="sec-head"><h2>Questions</h2></div>
       <div class="faq">
+        <details><summary>The game says "Invalid login or password".</summary><p>You probably don't have an account yet: logging in with a new name no longer creates one. Make one on the <a href="#signup">Sign up</a> page first. Already registered? Check the spelling. Usernames ignore capitals, passwords don't.</p></details>
+        <details><summary>I forgot my password.</summary><p>There is no email reset, because we never ask for an email. Ask a staff member in the community channel and they will help you back in.</p></details>
         <details><summary>Is this an official product?</summary><p>No. It is an unofficial, fan-made, non-commercial project with no connection to Nintendo, The Pokémon Company, The Pokémon Company International, Creatures Inc. or GAME FREAK inc., and none of them endorse it.</p></details>
         <details><summary>Why don't you provide the client?</summary><p>The game client belongs to its original publisher, so this project does not host or redistribute it. The link above goes to a third-party archive page. Use it at your own discretion and check what applies where you live.</p></details>
         <details><summary>Does it cost anything?</summary><p>No. Nothing here is for sale.</p></details>
@@ -740,12 +780,18 @@ var CONFIG = {
   clientVersion: "2.95.0.5815",
   archiveUrl: "https://web.archive.org/web/20231130155334if_/https://tcgo-installer.s3.amazonaws.com/PokemonInstaller.msi",
   host: "game.93013302.xyz",          /* game server hostname */
+  registerUrl: "https://assets.93013302.xyz/register",  /* the game server's sign-up page; "" hides the button */
   assetBase: "http://assets.93013302.xyz/",  /* asset server URL */
   gitUrl: "",                         /* your own git server, e.g. https://git.example.com/you/ptcgo-revival */
   community: [ { label: "Join the Discord", url: "https://discord.gg/EvenQqE8a" } ]
 };
 (function () {
   document.getElementById('cv').textContent = CONFIG.clientVersion;
+  document.querySelectorAll('.signup-link').forEach(function (a) {
+    if (a.id !== 'signup-btn') return;
+    if (CONFIG.registerUrl) { a.href = CONFIG.registerUrl; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; document.getElementById('signup-closed-note').style.display = 'block'; }
+  });
   var cfg = 'hostname=' + CONFIG.host + '\nversionURL=' + CONFIG.assetBase + '\nassetURL=' + CONFIG.assetBase;
   document.getElementById('c-cfg').textContent = cfg;
   var b = document.getElementById('client-btn');
