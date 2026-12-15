@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PTCGO Revival (updated card search and progress)</title>
 <meta name="description" content="An independent, from-scratch client and community server for a Pokémon-style online trading card game. Unofficial fan project, not affiliated with Nintendo or The Pokémon Company.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Signika:wght@400;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="referrer" content="no-referrer">
 <style>
 /* Layout idea: a collector's checklist. Condensed stamped numerals, ruled spec rows,
    one foil-sheen card stack as the only loud element. */
@@ -436,6 +434,9 @@ footer h2 { color: #fff; }
 }
 @media (prefers-reduced-motion: reduce) { .panel { transition: none; } }
 footer .contact a { color: inherit; text-decoration: underline; }
+footer .policy-links { display:flex; flex-wrap:wrap; gap:8px 18px; margin:16px 0; }
+footer .policy-links a { text-decoration:underline; }
+.policy-note a { text-decoration:underline; }
 </style>
 </head>
 <body>
@@ -595,6 +596,7 @@ footer .contact a { color: inherit; text-decoration: underline; }
           <div class="no">Step 1 / 3</div>
           <h3>Get the client</h3>
           <p>Download the original Windows installer (<b>PokemonInstaller.msi</b>) from the Internet Archive and install it. We do not host it and are not affiliated with its publisher. The server is built for client version <b id="cv"></b>, and other versions may not connect.</p>
+          <p class="fine policy-note">This is third-party legacy software. Review the <a href="terms.html#software">download and security notice</a> first.</p>
           <a class="btn primary" id="client-btn" href="#">Download the installer (.msi)</a>
         </div></div>
         <div class="panel"><div class="inner holo">
@@ -646,6 +648,7 @@ footer .contact a { color: inherit; text-decoration: underline; }
           <div class="no">Register</div>
           <h3>Create your account</h3>
           <p>Choose a password of 8 to 64 characters you don't use anywhere else. Type the code from the picture (press <b>New code</b> if you can't read it), then press <b>Create account</b>.</p>
+          <p class="fine policy-note">Before registering, read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>. Use a unique password and do not enter your real name. The game connection’s encryption has not been verified by this website.</p>
           <a class="btn primary signup-link" id="signup-btn" href="#">Open the sign-up page</a>
           <p class="fine" id="signup-closed-note" style="display:none">Sign-up link coming soon.</p>
         </div></div>
@@ -732,7 +735,7 @@ footer .contact a { color: inherit; text-decoration: underline; }
       <div class="sec-head"><h2>Questions</h2></div>
       <div class="faq">
         <details><summary>The game says "Invalid login or password".</summary><p>You probably don't have an account yet: logging in with a new name no longer creates one. Make one on the <a href="#signup">Sign up</a> page first. Already registered? Check the spelling. Usernames ignore capitals, passwords don't.</p></details>
-        <details><summary>I forgot my password.</summary><p>There is no email reset, because we never ask for an email. Ask a staff member in the community channel and they will help you back in.</p></details>
+        <details><summary>I forgot my password.</summary><p>There is no email reset, because we never ask for an email. Contact staff privately for recovery help. Never post passwords or recovery details in public channels.</p></details>
         <details><summary>Is this an official product?</summary><p>No. It is an unofficial, fan-made, non-commercial project with no connection to Nintendo, The Pokémon Company, The Pokémon Company International, Creatures Inc. or GAME FREAK inc., and none of them endorse it.</p></details>
         <details><summary>Why don't you provide the client?</summary><p>The game client belongs to its original publisher, so this project does not host or redistribute it. The link above goes to a third-party archive page. Use it at your own discretion and check what applies where you live.</p></details>
         <details><summary>Does it cost anything?</summary><p>No. Nothing here is for sale.</p></details>
@@ -755,6 +758,7 @@ footer .contact a { color: inherit; text-decoration: underline; }
       <div><ul id="foot-links"></ul></div>
     </div>
     <p class="contact">Contact, including DMCA / takedown requests: <a href="mailto:preppyslimevideos@gmail.com">preppyslimevideos@gmail.com</a></p>
+    <nav class="policy-links" aria-label="Legal policies"><a href="privacy.html">Privacy Policy</a><a href="cookies.html">Cookie Policy</a><a href="terms.html">Terms of Use</a><a href="community-rules.html">Community Rules</a><a href="copyright.html">Copyright &amp; takedowns</a><a href="security.html">Security &amp; reporting</a></nav>
     <div class="legal">Coverage figures change as the project does.</div>
   </div>
 </footer>

@@ -9,3 +9,9 @@ from the `main` branch (root folder). It is one self-contained page: `index.html
 
 Unofficial fan project, not affiliated with Nintendo, The Pokémon Company or any
 related company.
+
+## Legal and privacy
+
+Draft website policies: [Privacy](privacy.html), [Cookies](cookies.html), [Terms](terms.html), [Community rules](community-rules.html), [Copyright](copyright.html), [Security](security.html).
+
+Before publication, complete the [legal release checklist](LEGAL-REVIEW.md). The separate game and registration services are not included in this repository.
