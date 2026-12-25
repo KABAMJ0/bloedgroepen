@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards | PTCGO Revival</title>
+<meta name="description" content="Look up a card and see if it fully works on the server.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <p class="small">Unofficial fan project. Not affiliated with, endorsed by or sponsored by Nintendo, The Pokémon Company or any related company.</p>
+  <div class="bar">
+    <a class="name" href="index.html">PTCGO Revival</a>
+    <nav aria-label="Main">
+      <a href="join.html">How to join</a>
+      <a href="cards.html" aria-current="page">Cards</a>
+      <a href="sets.html">Sets</a>
+      <a href="patch-notes.html">Patch notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="https://discord.gg/EvenQqE8a" data-link="discord">Discord</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1>Cards</h1>
+<p>Search any card to see whether its attacks and Abilities are fully implemented. "Partly" lists what is still missing: those parts deal printed damage only or do nothing yet.</p>
+<div class="fields">
+<label class="wide">Card name<input id="cs-q" type="search" placeholder="For example Furret" autocomplete="off"></label>
+<label>Set<select id="cs-set"><option value="">All sets</option></select></label>
+</div>
+<p id="cs-meta" role="status">Type at least 2 letters.</p>
+<table id="cs-table" hidden><thead><tr><th scope="col">Card</th><th scope="col">Set</th><th scope="col">Number</th><th scope="col">Works</th></tr></thead><tbody></tbody></table>
+<p class="small">Status is read from the server's card scripts. The live server can bind some effects from printed wording at startup, so a card marked "Partly" may already work in a match. Report any card that behaves wrongly on <a href="https://discord.gg/EvenQqE8a" data-link="discord">Discord</a>.</p>
+</main>
+<footer class="small">
+  <p>PTCGO Revival is an unofficial, fan-made, non-commercial project. It is not affiliated with, endorsed, sponsored or approved by Nintendo, The Pokémon Company, The Pokémon Company International, Creatures Inc. or GAME FREAK inc. Pokémon and related names, characters and artwork are trademarks or copyrights of their respective owners and are mentioned only to describe the kind of game this server supports. This site does not host the game client.</p>
+  <p>Contact, including DMCA / takedown requests: <a href="mailto:preppyslimevideos@gmail.com">preppyslimevideos@gmail.com</a></p>
+  <nav aria-label="Legal">
+      <a href="privacy.html">Privacy</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="terms.html">Terms</a>
+      <a href="community-rules.html">Rules</a>
+      <a href="copyright.html">Copyright</a>
+      <a href="security.html">Security</a>
+  </nav>
+</footer>
+<script src="config.js"></script>
+<script src="cards-data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

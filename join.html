@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to join | PTCGO Revival</title>
+<meta name="description" content="Install the original client, edit cake.cfg and make an account.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <p class="small">Unofficial fan project. Not affiliated with, endorsed by or sponsored by Nintendo, The Pokémon Company or any related company.</p>
+  <div class="bar">
+    <a class="name" href="index.html">PTCGO Revival</a>
+    <nav aria-label="Main">
+      <a href="join.html" aria-current="page">How to join</a>
+      <a href="cards.html">Cards</a>
+      <a href="sets.html">Sets</a>
+      <a href="patch-notes.html">Patch notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="https://discord.gg/EvenQqE8a" data-link="discord">Discord</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1>How to join</h1>
+<p>You need the original game client, which this site does not host, and a small edit to point it at our server.</p>
+
+<section id="client">
+<h2>1. Get the client</h2>
+<p>Download the original Windows installer (<b>PokemonInstaller.msi</b>) from the Internet Archive and install it. We do not host it and are not affiliated with its publisher. The server is built for client version <b data-version>2.95.0.5815</b>, and other versions may not connect.</p>
+<p>This is third-party legacy software. Review the <a href="terms.html#software">download and security notice</a> first.</p>
+<p><a href="https://web.archive.org/web/20231130155334if_/https://tcgo-installer.s3.amazonaws.com/PokemonInstaller.msi" data-link="client" rel="noopener">Download the installer (.msi)</a></p>
+</section>
+
+<section id="config">
+<h2>2. Edit the server</h2>
+<ol>
+<li>Press the <b>Windows key</b> and type <b>Pokemon Trading Card Game Online</b>.</li>
+<li>Right-click the result and choose <b>Open file location</b>.</li>
+<li>Right-click the shortcut that opens and choose <b>Open file location</b> again.</li>
+<li>Open the <b>Pokemon Trading Card Game Online_Data</b> folder.</li>
+<li>Right-click <b>cake.cfg</b>, open it with Notepad, and replace these three lines. Save the file.
+<pre id="cfg" data-config>hostname=game.93013302.xyz
+versionURL=http://assets.93013302.xyz/
+assetURL=http://assets.93013302.xyz/</pre>
+<button type="button" data-copy="cfg">Copy</button></li>
+</ol>
+<p>If Notepad will not let you save, close it, right-click Notepad, choose Run as administrator, and open <code>cake.cfg</code> from there. Keep a copy of the original <code>cake.cfg</code> before you edit it. Changing it back reverts the client to its original settings.</p>
+</section>
+
+<section id="account">
+<h2>3. Make an account</h2>
+<p>Accounts are made on the sign-up page, not in the game.</p>
+<ul>
+<li><b>Name:</b> 3 to 16 letters, digits, <b>.</b> <b>_</b> or <b>-</b>, starting with a letter or digit. It is also your name in the game. Capitals don't matter for logging in: <b>Ash</b> and <b>ash</b> are the same account. Do not use your real name.</li>
+<li><b>Password:</b> 8 to 64 characters you don't use anywhere else. Never share it: staff will never ask for it.</li>
+</ul>
+<p>Type the code from the picture (press <b>New code</b> if you can't read it), then press <b>Create account</b>. The game connection's encryption has not been verified by this website.</p>
+<p>Before registering, read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+<p><a href="https://assets.93013302.xyz/register" data-link="register" rel="noopener">Open the sign-up page</a></p>
+<p>To keep bots out, each internet connection can make 3 accounts a day and try 10 times an hour. Sign-ups are sometimes closed for maintenance; the page says so, and existing accounts can always log in. One account per player, please.</p>
+</section>
+
+<section id="play">
+<h2>4. Play</h2>
+<p>Start the client and log in with that name and password. Your starter decks are waiting. Pick one and join the Versus queue.</p>
+</section>
+
+<section id="requirements">
+<h2>Requirements</h2>
+<p><b>System:</b> a Windows computer. The original installer is a Windows .msi file.</p>
+<p><b>Network:</b> your network must allow outbound TCP on port 39389 for the game connection and port 80 for downloads, unless the server owner says otherwise.</p>
+</section>
+
+<section id="linux">
+<h2>Linux</h2>
+<p>Experimental. The game is a Windows program, so on Linux it runs through Wine. This script does steps 1 and 2 for you.</p>
+<p>Install Wine first (for example <code>sudo apt install wine64 wine32</code> on Debian or Ubuntu, or your distribution's Wine package). Then save this as <code>ptcgo-linux.sh</code>, read it, and run it with <code>bash ptcgo-linux.sh</code>. It installs the game in its own Wine folder and points it at our server.</p>
+<pre id="linux-script" class="long">The script needs JavaScript to show here.</pre>
+<button type="button" data-copy="linux-script">Copy</button>
+<p>The script downloads the installer from the Internet Archive onto your computer, and does not touch your other Wine programs. It is untested on some setups, so if it fails, run the same steps by hand: install the <code>.msi</code> with <code>wine msiexec /i PokemonInstaller.msi</code>, then edit <code>cake.cfg</code> as shown above.</p>
+<p>Steam Deck: add the installed game to Steam as a non-Steam game and run it with Proton.</p>
+</section>
+</main>
+<footer class="small">
+  <p>PTCGO Revival is an unofficial, fan-made, non-commercial project. It is not affiliated with, endorsed, sponsored or approved by Nintendo, The Pokémon Company, The Pokémon Company International, Creatures Inc. or GAME FREAK inc. Pokémon and related names, characters and artwork are trademarks or copyrights of their respective owners and are mentioned only to describe the kind of game this server supports. This site does not host the game client.</p>
+  <p>Contact, including DMCA / takedown requests: <a href="mailto:preppyslimevideos@gmail.com">preppyslimevideos@gmail.com</a></p>
+  <nav aria-label="Legal">
+      <a href="privacy.html">Privacy</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="terms.html">Terms</a>
+      <a href="community-rules.html">Rules</a>
+      <a href="copyright.html">Copyright</a>
+      <a href="security.html">Security</a>
+  </nav>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
